@@ -1,0 +1,96 @@
+.reports-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #120f2d;
+  color: white;
+}
+
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.reports-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.report-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.report-buttons button {
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.excel-btn {
+  background: linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+}
+
+.pdf-btn {
+  background: linear-gradient(
+    135deg,
+    #ff4b91,
+    #8e44ff
+  );
+}
+
+.report-buttons button:hover {
+  transform: translateY(-3px);
+}
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(350px, 1fr)
+  );
+  gap: 25px;
+}
+
+.report-card {
+  background: #211b45;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.report-card h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.report-card p {
+  color: #b8b8d0;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.report-stats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.report-stats span {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.report-stats h3 {
+  margin-top: 8px;
+  font-size: 28px;
+}
